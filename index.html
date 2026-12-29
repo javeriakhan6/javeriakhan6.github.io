@@ -1,9 +1,381 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Javeria Khan — filmmaker, creative producer and on-camera storyteller based in Lahore, Pakistan."><meta name="theme-color" content="#392642"><title>Javeria Khan — Creative Portfolio</title><link rel="icon" type="image/png" href="favicon.png"><link rel="stylesheet" href="styles.css"></head><body><a class="skip" href="#work">Skip to work</a><header><div class="wrap nav"><a class="logo" href="#top" aria-label="Javeria home">javeria<span style="color:var(--yellow)">.</span></a><nav aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a><a class="contactnav" href="#contact">Contact</a></nav></div></header>
-<main id="top"><section class="hero"><div class="wrap hero-inner"><h1><span id="hero-greeting">hi, i'm</span> <em id="hero-name">javeria.</em></h1><div class="collage" aria-label="Personal photographs"><figure class="photo window"><img src="assets/window.webp" alt="Javeria sitting in a circular window surrounded by ivy"></figure><figure class="photo mainpic"><img src="assets/portrait.webp" alt="Javeria in a pink outfit"></figure><figure class="photo kid"><img src="assets/kid.webp" alt="Javeria's childhood school portrait"><figcaption class="hand" id="child-caption">little me!</figcaption></figure><figure class="photo fun"><img src="assets/fun.webp" alt="Javeria wearing a playful yellow headpiece"></figure><figure class="photo trip"><img src="assets/travel.webp" alt="Javeria holding a snowman in the mountains"></figure><span class="star" aria-hidden="true">✳</span><span class="star2" aria-hidden="true">✦</span><span class="note hand" id="hero-note">a little bit of everything.</span></div><div class="hero-copy"><p class="story"><span id="hero-story">i like telling</span> <em id="hero-story-accent">stories.</em></p><p class="tag" id="hero-tagline">from both sides of the camera.</p><p class="intro" id="hero-intro">Filmmaking · creative production · on-camera storytelling</p><a class="cta" id="hero-button" href="#work">See my work</a></div></div></section><div class="strip"><span>FILMMAKING</span> ✦ <span>CREATIVE DIRECTION</span> ✦ <span>PRODUCTION</span> ✦ <span>ON-CAMERA</span></div>
-<section class="light section" id="work"><div class="wrap"><div class="section-head"><div><div class="eyebrow">01 / Film & visual storytelling</div><h2>Behind the camera.</h2></div><p>Short films, video essays, music videos and documentaries. A collection of different ways I've explored telling stories.</p></div><div class="filters" aria-label="Filter films"><button data-filter="all" aria-pressed="true">All films</button><button data-filter="narrative" aria-pressed="false">Short films</button><button data-filter="other" aria-pressed="false">Other formats</button></div><div class="gallery" id="films"></div></div></section>
-<section class="section" id="on-camera"><div class="wrap"><div class="section-head"><div><div class="eyebrow" style="color:var(--yellow)">02 / The other side of the lens</div><h2>In front of the camera.</h2></div><p>Presenting, scripted short-form content, hosting and exploring acting. Selected work from GoGrad, SPADES and a collaboration with Haider Ali Shah.</p></div><div class="reels" id="reels"></div><h3 class="subhead">Longer conversations.</h3><div class="pods" id="pods"></div></div></section>
-<section class="section light" id="experience"><div class="wrap"><div class="section-head"><div><div class="eyebrow">03 / Creative & professional work</div><h2>Making things happen.</h2></div><p>Beyond my own films, I've worked across brand content, production teams, science communication and creative leadership.</p></div><div class="experience" id="experience-list"></div></div></section>
-<section class="section" id="about"><div class="wrap about"><div class="about-image"><img loading="lazy" src="assets/about.webp" alt="Portrait of Javeria against green foliage"></div><div><div class="eyebrow" style="color:var(--yellow)">04 / A little about me</div><h2>More than one<br><em>job title.</em></h2><div id="about-copy"></div><a id="about-letterboxd" href="https://letterboxd.com/javeriakhan/" target="_blank" rel="noopener">Find me on Letterboxd ↗</a></div></div></section></main>
-<footer id="contact" class="footer"><div class="wrap"><div class="eyebrow">05 / Say hello</div><h2>Let's make something.</h2><p id="contact-text"></p><div class="socials" id="social-links"></div><div class="footer-bottom"><span>Javeria Khan · Lahore, Pakistan</span><a href="#top">Back to top ↑</a></div></div></footer>
-<dialog id="player"><div class="dialogtop"><span class="eyebrow">Watch / Selected work</span><button class="close" aria-label="Close video">✕</button></div><div class="video" id="video"></div><div class="dialogtitle" id="film-title"></div><div id="film-desc"></div><p id="film-credits" style="margin-top:8px;color:var(--muted);white-space:pre-line"></p><a class="dialoglink" id="film-link" target="_blank" rel="noopener">Open on YouTube ↗</a></dialog>
-<script src="site.js"></script><script src="projects.js"></script><script src="experience.js"></script><script src="app.js"></script></body></html>
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Javeria Khan — filmmaker, creative producer and on-camera storyteller based in Lahore, Pakistan.">
+    <meta name="theme-color" content="#392642">
+
+    <title>Javeria Khan — Creative Portfolio</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="favicon.png">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <a class="skip" href="#work">Skip to work</a>
+
+    <!-- ==============================
+         NAVIGATION
+    =============================== -->
+
+    <header>
+        <div class="wrap nav">
+
+            <a class="logo" href="#top" aria-label="Javeria home">
+                javeria<span style="color:var(--yellow)">.</span>
+            </a>
+
+            <nav aria-label="Main navigation">
+                <a href="#work">Work</a>
+                <a href="#about">About</a>
+                <a class="contactnav" href="#contact">Contact</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main id="top">
+
+        <!-- ==============================
+             HERO SECTION
+        =============================== -->
+
+        <section class="hero">
+            <div class="wrap hero-inner">
+
+                <!-- Main heading -->
+                <h1>
+                    <span id="hero-greeting">hi, i'm</span>
+                    <em id="hero-name">javeria.</em>
+                </h1>
+
+                <!-- Photo collage -->
+                <div class="collage" aria-label="Personal photographs">
+
+                    <figure class="photo window">
+                        <img src="assets/window.webp"
+                             alt="Javeria sitting in a circular window surrounded by ivy">
+                    </figure>
+
+                    <figure class="photo mainpic">
+                        <img src="assets/portrait.webp"
+                             alt="Javeria in a pink outfit">
+                    </figure>
+
+                    <figure class="photo kid">
+                        <img src="assets/kid.webp"
+                             alt="Javeria's childhood school portrait">
+
+                        <figcaption class="hand" id="child-caption">
+                            little me!
+                        </figcaption>
+                    </figure>
+
+                    <figure class="photo fun">
+                        <img src="assets/fun.webp"
+                             alt="Javeria wearing a playful yellow headpiece">
+                    </figure>
+
+                    <figure class="photo trip">
+                        <img src="assets/travel.webp"
+                             alt="Javeria holding a snowman in the mountains">
+                    </figure>
+
+                    <!-- Decorative elements -->
+                    <span class="star" aria-hidden="true">✳</span>
+                    <span class="star2" aria-hidden="true">✦</span>
+
+                    <span class="note hand" id="hero-note">
+                        a little bit of everything.
+                    </span>
+
+                </div>
+
+                <!-- Hero introduction -->
+                <div class="hero-copy">
+
+                    <p class="story">
+                        <span id="hero-story">i like telling</span>
+                        <em id="hero-story-accent">stories.</em>
+                    </p>
+
+                    <p class="tag" id="hero-tagline">
+                        from both sides of the camera.
+                    </p>
+
+                    <p class="intro" id="hero-intro">
+                        Filmmaking · creative production · on-camera storytelling
+                    </p>
+
+                    <a class="cta" id="hero-button" href="#work">
+                        See my work
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills strip -->
+        <div class="strip">
+            <span>FILMMAKING</span> ✦
+            <span>CREATIVE DIRECTION</span> ✦
+            <span>PRODUCTION</span> ✦
+            <span>ON-CAMERA</span>
+        </div>
+
+
+        <!-- ==============================
+             01 — BEHIND THE CAMERA
+        =============================== -->
+
+        <section class="light section" id="work">
+            <div class="wrap">
+
+                <div class="section-head">
+
+                    <div>
+                        <div class="eyebrow">
+                            01 / Film & visual storytelling
+                        </div>
+
+                        <h2>Behind the camera.</h2>
+                    </div>
+
+                    <p>
+                        Short films, video essays, music videos and documentaries.
+                        A collection of different ways I've explored telling stories.
+                    </p>
+
+                </div>
+
+                <!-- Film category filters -->
+                <div class="filters" aria-label="Filter films">
+
+                    <button data-filter="all" aria-pressed="true">
+                        All films
+                    </button>
+
+                    <button data-filter="narrative" aria-pressed="false">
+                        Short films
+                    </button>
+
+                    <button data-filter="other" aria-pressed="false">
+                        Other formats
+                    </button>
+
+                </div>
+
+                <!-- Films are loaded from projects.js -->
+                <div class="gallery" id="films"></div>
+
+            </div>
+        </section>
+
+
+        <!-- ==============================
+             02 — IN FRONT OF THE CAMERA
+        =============================== -->
+
+        <section class="section" id="on-camera">
+            <div class="wrap">
+
+                <div class="section-head">
+
+                    <div>
+                        <div class="eyebrow" style="color:var(--yellow)">
+                            02 / The other side of the lens
+                        </div>
+
+                        <h2>In front of the camera.</h2>
+                    </div>
+
+                    <p>
+                        Presenting, scripted short-form content, hosting and exploring
+                        acting. Selected work from GoGrad, SPADES and a collaboration
+                        with Haider Ali Shah.
+                    </p>
+
+                </div>
+
+                <!-- Instagram reels -->
+                <div class="reels" id="reels"></div>
+
+                <!-- Podcasts -->
+                <h3 class="subhead">Longer conversations.</h3>
+
+                <div class="pods" id="pods"></div>
+
+            </div>
+        </section>
+
+
+        <!-- ==============================
+             03 — PROFESSIONAL EXPERIENCE
+        =============================== -->
+
+        <section class="section light" id="experience">
+            <div class="wrap">
+
+                <div class="section-head">
+
+                    <div>
+                        <div class="eyebrow">
+                            03 / Creative & professional work
+                        </div>
+
+                        <h2>Making things happen.</h2>
+                    </div>
+
+                    <p>
+                        Beyond my own films, I've worked across brand content,
+                        production teams, science communication and creative leadership.
+                    </p>
+
+                </div>
+
+                <!-- Experience is loaded from experience.js -->
+                <div class="experience" id="experience-list"></div>
+
+            </div>
+        </section>
+
+
+        <!-- ==============================
+             04 — ABOUT ME
+        =============================== -->
+
+        <section class="section" id="about">
+            <div class="wrap about">
+
+                <!-- About Me photograph -->
+                <div class="about-image">
+                    <img loading="lazy"
+                         src="assets/about.webp"
+                         alt="Portrait of Javeria against green foliage">
+                </div>
+
+                <!-- About Me content -->
+                <div>
+
+                    <div class="eyebrow" style="color:var(--yellow)">
+                        04 / A little about me
+                    </div>
+
+                    <h2>
+                        More than one<br>
+                        <em>job title.</em>
+                    </h2>
+
+                    <!-- Biography is loaded from site.js -->
+                    <div id="about-copy"></div>
+
+                    <a id="about-letterboxd"
+                       href="https://letterboxd.com/javeriakhan/"
+                       target="_blank"
+                       rel="noopener">
+                        Find me on Letterboxd ↗
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- ==============================
+         05 — CONTACT & FOOTER
+    =============================== -->
+
+    <footer id="contact" class="footer">
+        <div class="wrap">
+
+            <div class="eyebrow">
+                05 / Say hello
+            </div>
+
+            <h2>Let's make something.</h2>
+
+            <!-- Contact information from site.js -->
+            <p id="contact-text"></p>
+
+            <!-- Social links from site.js -->
+            <div class="socials" id="social-links"></div>
+
+            <div class="footer-bottom">
+                <span>Javeria Khan · Lahore, Pakistan</span>
+                <a href="#top">Back to top ↑</a>
+            </div>
+
+        </div>
+    </footer>
+
+
+    <!-- ==============================
+         VIDEO PLAYER POPUP
+    =============================== -->
+
+    <dialog id="player">
+
+        <div class="dialogtop">
+
+            <span class="eyebrow">
+                Watch / Selected work
+            </span>
+
+            <button class="close" aria-label="Close video">
+                ✕
+            </button>
+
+        </div>
+
+        <!-- Embedded video -->
+        <div class="video" id="video"></div>
+
+        <!-- Film title -->
+        <div class="dialogtitle" id="film-title"></div>
+
+        <!-- Film description -->
+        <div id="film-desc"></div>
+
+        <!-- Film credits -->
+        <p id="film-credits"
+           style="margin-top:8px;color:var(--muted);white-space:pre-line">
+        </p>
+
+        <!-- Original YouTube link -->
+        <a class="dialoglink"
+           id="film-link"
+           target="_blank"
+           rel="noopener">
+            Open on YouTube ↗
+        </a>
+
+    </dialog>
+
+
+    <!-- ==============================
+         JAVASCRIPT FILES
+    =============================== -->
+
+    <!-- Personal information and website copy -->
+    <script src="site.js"></script>
+
+    <!-- Films, reels and podcasts -->
+    <script src="projects.js"></script>
+
+    <!-- Professional experience -->
+    <script src="experience.js"></script>
+
+    <!-- Website functionality -->
+    <script src="app.js"></script>
+
+</body>
+</html>
